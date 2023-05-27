@@ -13,7 +13,7 @@
 | redm_hide_other_deathnotice | Скрытие чужих событий убийства\смерти (deathnotice) для игроков | `boolean` | ReDeathmatch |
 | redm_spawn_preset | Выбор предустановки для работы спавн-менеджера | `preset` - предустановленный; </br>`<preset_name>` - другой имплементированный | ReDeathmatch |
 | redm_modes_switch | Выбор режима работы режима раундов (Multi-CFG) | `sequentially` - выбора по очереди; </br> `random` - случайный режим каждый раунд. | ReDeathmatch |
-| redm_keep_weapon_slot | Сохранение слота оружия при убийстве противника. | `boolean` | ReDeathmatch |
+| redm_keep_weapon_slot | При возрождении и получении экипировки игроку восстанавливается последний используемый слот (оружие). | `boolean` | ReDeathmatch |
 | redm_active | Отображение состояния работы мода | `boolean` | ReDeathmatch |
 | mp_randomspawn | Рандомный спавн для игроков | `0` - отключено; </br> `1` - все команды будут спавниться в любых точках; </br> `2` - только T; </br> `2` - только CT | redm_spawns |
 | mp_randomspawn_los | Проверять ли видимость противниками возрождаемого игрока перед спавном на точку | `boolean` | redm_spawns |
