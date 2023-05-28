@@ -6,6 +6,10 @@
  - [[Команды|Команды]]
  - [[CVar'ы|CVar'ы]]
 ---
-
 # 🇺🇸 English version
- - TODO
+ - [[Installation|Installation]]
+ - [[Requirements|Requirements]]
+ - [[Configuration|Configuration]]
+ - [[Plugins|Plugins]]
+ - [[Commands|Commands]]
+ - [[Cvar's|Cvar's]]
