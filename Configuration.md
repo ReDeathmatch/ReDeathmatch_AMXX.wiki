@@ -1,7 +1,7 @@
 ## Main configuration 
 Found in `amxmodx/configs/redm/gamemode_deathmatch.json` file.
 
-❗❗❗❗ Everything that relates to Deathmatch mode **must** be configured only in this file.
+❗❗❗ Everything that relates to Deathmatch mode **must** be configured only in this file.
 
 ## Additional configuration:
 There is support for additional configuration, by loading the configuration for:
