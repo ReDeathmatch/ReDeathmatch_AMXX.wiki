@@ -1,5 +1,9 @@
 The mod adds new CVar's, for easy configuration.
-
+The complete and up-to-date list can be seen with the command:
+```
+amxx cvars ReDeathmatch; amxx cvars redm_
+```
+---
 | Name | Description | Value | Plugin |
 | - | - | - | - |
 | redm_version | **System**, displays in Source Query information about the used mod | `<version_mod>` | ReDeathmatch |
